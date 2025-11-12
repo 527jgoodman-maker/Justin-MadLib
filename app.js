@@ -13,30 +13,36 @@
   - Write your own prompts and story!
 */
 
-/* 1) CREATE VARIABLES 
-   - Make one variable per word you need (e.g., a noun, a verb, an adjective, a place, a number, etc.)
-   - Use prompt() to ask the user for each word.
-   - EXAMPLE CATEGORIES (choose your own): noun1, adjective1, verbPast, place, animal, food
-   - Name variables clearly so you remember what each one is for.
-*/
+/* 1) CREATE VARIABLES */
+// Ask the user for different types of words
+let name = prompt("Enter a person's name:");
+let adjective = prompt("Enter an adjective:");
+let animal = prompt("Enter an animal:");
+let place = prompt("Enter a place:");
+let verbPast = prompt("Enter a past-tense verb:");
+let food = prompt("Enter your favorite food:");
+let number = prompt("Enter a number:");
 
-// let ________ = prompt("Ask the user for ________");
-// let ________ = prompt("Ask the user for ________");
-// (Add as many as your story needs)
-
-/* 2) BUILD YOUR STORY STRING
-   - Use a template literal: it starts and ends with backticks (the ` key).
-   - Insert variables with ${variableName} in your sentence.
-   - Keep it fun! Make sure your story uses ALL the variables you collected.
-*/
+/* 2) BUILD YOUR STORY STRING */
+// Use a template literal to build a fun story using the user's words
+let story = `
+  <h2>The Day ${name} Met a ${adjective} ${animal}</h2>
+  <p>
+    One sunny morning, ${name} went to ${place} to find some ${food}. 
+    Suddenly, a ${adjective} ${animal} appeared out of nowhere! 
+    Without thinking, ${name} ${verbPast} as fast as they could but not before 
+    dropping ${number} pieces of ${food} all over the ground.
+  </p>
+  <p>
+    In the end, the ${animal} helped ${name} clean up and they became best friends.
+  </p>
+`;
 
 // let story = `Write your story here using ${_____} and ${_____} etc.`;
 
-/* 3) DISPLAY THE STORY ON THE PAGE
-   - Select the element with id "madlib-output" using document.getElementById(...)
-   - Set its .innerHTML to your story variable from Step 2.
-   - Optional: include simple <strong> or <em> tags inside your story string for emphasis.
-*/
+/* 3) DISPLAY THE STORY ON THE PAGE */
+// Put the finished story inside the element with id "madlib-output"
+document.getElementById("madlib-output").innerHTML = story;
 
 // document.getElementById("madlib-output").innerHTML = /* your story variable */ ;
 
